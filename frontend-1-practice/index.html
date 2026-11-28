@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Выберите дату и время — Barber &amp; Co</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Zilla+Slab:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Шапка сайта -->
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="#">Barber &amp; Co</a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a class="nav__link" href="#">Услуги</a>
+        <a class="nav__link" href="#">Мастера</a>
+        <a class="nav__link" href="#">Отзывы</a>
+        <a class="nav__link" href="#">Контакты</a>
+        <a class="btn btn--primary btn--small" href="#">Записаться</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Шаги записи -->
+  <div class="steps">
+    <ol class="container steps__list" aria-label="Шаги записи">
+      <li class="step step--done">
+        <span class="step__circle">
+          <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 6.3l2.4 2.4 4.6-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="step__label">Мастер</span>
+      </li>
+      <li class="step__line step__line--done" aria-hidden="true"></li>
+      <li class="step step--done">
+        <span class="step__circle">
+          <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 6.3l2.4 2.4 4.6-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="step__label">Услуга</span>
+      </li>
+      <li class="step__line step__line--done" aria-hidden="true"></li>
+      <li class="step step--active" aria-current="step">
+        <span class="step__circle">3</span>
+        <span class="step__label">Дата и время</span>
+      </li>
+      <li class="step__line" aria-hidden="true"></li>
+      <li class="step">
+        <span class="step__circle">4</span>
+        <span class="step__label">Контакты</span>
+      </li>
+      <li class="step__line" aria-hidden="true"></li>
+      <li class="step">
+        <span class="step__circle">5</span>
+        <span class="step__label">Подтверждение</span>
+      </li>
+    </ol>
+  </div>
+
+  <main class="main">
+    <div class="container">
+
+      <a class="back-link" href="#">← Назад</a>
+      <h1 class="title">Выберите дату и время</h1>
+      <p class="subtitle">Мастер: Дмитрий · 100 мин</p>
+
+      <div class="booking">
+
+        <!-- Календарь -->
+        <section class="card calendar" aria-labelledby="calendar-title">
+          <div class="calendar__head">
+            <h2 class="calendar__title" id="calendar-title">Декабрь 2026</h2>
+            <div class="calendar__nav">
+              <button class="icon-btn" type="button" aria-label="Предыдущий месяц">‹</button>
+              <button class="icon-btn" type="button" aria-label="Следующий месяц">›</button>
+            </div>
+          </div>
+
+          <div class="calendar__weekdays" aria-hidden="true">
+            <span>Пн</span><span>Вт</span><span>Ср</span><span>Чт</span><span>Пт</span><span>Сб</span><span>Вс</span>
+          </div>
+
+          <div class="calendar__days">
+            <button class="day" type="button" disabled>30</button>
+            <button class="day day--free" type="button">1</button>
+            <button class="day day--free" type="button">2</button>
+            <button class="day day--free" type="button">3</button>
+            <button class="day day--free" type="button">4</button>
+            <button class="day day--free" type="button">5</button>
+            <button class="day" type="button" disabled>6</button>
+
+            <button class="day day--free" type="button">7</button>
+            <button class="day day--free day--selected" type="button" aria-pressed="true">8</button>
+            <button class="day day--free" type="button">9</button>
+            <button class="day day--free" type="button">10</button>
+            <button class="day day--free" type="button">11</button>
+            <button class="day day--free" type="button">12</button>
+            <button class="day" type="button" disabled>13</button>
+
+            <button class="day day--free" type="button">14</button>
+            <button class="day day--free" type="button">15</button>
+            <button class="day day--free" type="button">16</button>
+            <button class="day day--free" type="button">17</button>
+            <button class="day day--free" type="button">18</button>
+            <button class="day day--free" type="button">19</button>
+            <button class="day" type="button" disabled>20</button>
+
+            <button class="day day--free" type="button">21</button>
+            <button class="day day--free" type="button">22</button>
+            <button class="day day--free" type="button">23</button>
+            <button class="day day--free" type="button">24</button>
+            <button class="day" type="button" disabled>25</button>
+            <button class="day day--free" type="button">26</button>
+            <button class="day" type="button" disabled>27</button>
+
+            <button class="day day--free" type="button">28</button>
+            <button class="day day--free" type="button">29</button>
+            <button class="day day--free" type="button">30</button>
+            <button class="day day--free" type="button">31</button>
+            <button class="day" type="button" disabled>1</button>
+            <button class="day" type="button" disabled>2</button>
+            <button class="day" type="button" disabled>3</button>
+          </div>
+        </section>
+
+        <!-- Доступное время -->
+        <section class="card times" aria-labelledby="times-title">
+          <h2 class="times__title" id="times-title">Доступное время</h2>
+          <p class="times__date">8 декабря, вторник</p>
+
+          <div class="times__grid">
+            <button class="slot slot--free" type="button">10:00</button>
+            <button class="slot slot--busy" type="button" disabled>
+              <span class="slot__time">11:00</span>
+              <span class="slot__note">Занято</span>
+            </button>
+            <button class="slot slot--free" type="button">12:00</button>
+            <button class="slot slot--busy" type="button" disabled>
+              <span class="slot__time">13:00</span>
+              <span class="slot__note">Занято</span>
+            </button>
+            <button class="slot slot--free slot--selected" type="button" aria-pressed="true">14:00</button>
+            <button class="slot slot--free" type="button">15:00</button>
+            <button class="slot slot--free" type="button">16:00</button>
+            <button class="slot slot--free" type="button">17:00</button>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- Итог выбора и кнопки -->
+      <div class="summary">
+        <div class="summary__info">
+          <span class="summary__label">Вы выбрали</span>
+          <strong class="summary__value">8 декабря, 14:00</strong>
+        </div>
+        <div class="summary__actions">
+          <a class="btn btn--secondary" href="#">Назад</a>
+          <a class="btn btn--primary" href="#">Далее →</a>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Подвал -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+
+        <div class="footer__col">
+          <a class="logo logo--light" href="#">Barber &amp; Co</a>
+          <p class="footer__text">Классические стрижки, уход за бородой и атмосфера, куда хочется возвращаться.</p>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__heading">Контакты</h3>
+          <p class="footer__row">
+            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a4.5 4.5 0 0 0-4.5 4.5c0 3.2 4.5 8 4.5 8s4.5-4.8 4.5-8A4.5 4.5 0 0 0 8 1.5z" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="8" cy="6" r="1.6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>
+            ул. Садовая, 15, Москва
+          </p>
+          <a class="footer__phone" href="tel:+74951234567">
+            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.2 2h2.2l1 3-1.4 1c.7 1.4 1.8 2.5 3.2 3.2l1-1.4 3 1v2.2c0 .6-.5 1-1 1C6.700 13 3 9.300 2.200 3c0-.5.400-1 1-1z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>
+            +7 (495) 123-45-67
+          </a>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__heading">Режим работы</h3>
+          <p class="footer__hours">Пн–Пт: 9:00 – 21:00</p>
+          <p class="footer__hours">Сб–Вс: 10:00 – 19:00</p>
+        </div>
+
+      </div>
+
+      <div class="footer__bottom">
+        <span>© 2026. Все права защищены.</span>
+        <a class="footer__link" href="#">Политика конфиденциальности</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
